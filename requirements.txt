@@ -1,0 +1,12 @@
+# Bot de Telegram
+pyTelegramBotAPI>=4.15.0,<5.0.0
+
+# Variables de entorno
+python-dotenv>=1.0.0
+
+# Generación de códigos QR
+qrcode[pil]>=7.4.2
+
+# Servidor web (para health checks en Render/Railway)
+Flask>=3.0.0
+gunicorn>=21.2.0
